@@ -1,0 +1,15 @@
+# Respaldos y archivos temporales
+respaldos/
+respaldo*/
+*.log
+*.tmp
+
+# Archivos privados
+.env
+.env.*
+!.env.example
+
+# Dependencias y herramientas
+node_modules/
+.DS_Store
+Thumbs.db
