@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://decoraciones-tiempo-de-fiesta.vercel.app/sitemap.xml
